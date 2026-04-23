@@ -4,6 +4,7 @@ body {
     color: #302B3D;
     display: flex;
     justify-content: center;
+
 }
 
 button {
@@ -19,11 +20,7 @@ button {
 
 #container {
     width: 650px;
-}
-
-#score {
-    background-color: #fff;
-    margin-left: 50px;
+    padding: 50px;
 }
 
 button:hover {

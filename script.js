@@ -71,8 +71,12 @@ function playRound(humanChoice, computerChoice) {
 
     if (humanScore === 5) {
         para.textContent = para.textContent + " YOU WON!";
+        humanScore = 0;
+        computerScore = 0;
     } else if (computerScore === 5) {
         para.textContent = para.textContent + " THE COMPUTER WON!";
+        humanScore = 0;
+        computerScore = 0;
     }
 
     if (results.firstChild === para) {
